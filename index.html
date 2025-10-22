@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul Malik</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/grid.css">
+    <link rel="stylesheet" href="css/navbar.css">
+
+    <script src="./js/theme.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  
+    <script src="./js/bootstrap.bundle.min.js" defer></script>
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header class="mb-5 light-gray-header">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center py-2">
+          <!-- Left: 3 links -->
+          <div class="d-flex align-items-center gap-3">
+            <a class="link-underline link-underline-opacity-0 fw-semibold"
+               href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"
+               target="_blank" rel="noopener">HTML5</a>
+            <a class="link-underline link-underline-opacity-0 fw-semibold"
+               href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+               target="_blank" rel="noopener">JavaScript</a>
+            <a class="link-underline link-underline-opacity-0 fw-semibold"
+               href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+               target="_blank" rel="noopener">CSS</a>
+          </div>
+
+          <!-- Right: Dark / Light / Contact Me -->
+          <div class="d-flex align-items-center">
+            <div class="btn-group me-2">
+              <button class="btn btn-secondary btn-sm" data-bs-theme-value="dark">Dark</button>
+              <button class="btn btn-light btn-sm" data-bs-theme-value="light">Light</button>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm">Contact Me</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main grid -->
+    <main class="container">
+      <!-- First row -->
+      <div class="row mb-3 align-items-center g-2">
+        <div class="col-2 d-flex justify-content-end">
+          <h1 class="h5 mb-0">Enter n for n!</h1>
+        </div>
+        <div class="col-10 d-flex align-items-center">
+          <input id="numberInput" type="number" min="0" step="1" class="form-control" placeholder="e.g., 5" />
+        </div>
+      </div>
+
+      <!-- Second row -->
+      <div class="row align-items-center g-2">
+        <div class="col-2 d-flex justify-content-end align-items-center">
+          <!-- keep instructor’s function name -->
+          <button class="btn btn-secondary" onclick="calculatePower()">Enter</button>
+        </div>
+        <div class="col-10 d-flex align-items-center">
+          <div id="output" class="output-screen p-2 w-100">
+            Output will be displayed here…
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center light-gray-header mt-3 py-3">
+      <small>&copy; <span id="year"></span> Rahul . All rights reserved.</small>
+    </footer>
+  </body>
+</html>

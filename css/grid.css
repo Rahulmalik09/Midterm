@@ -1,0 +1,15 @@
+/* Custom styles for result screen */
+#resultScreen {
+    background-color: #332703 !important;
+}
+
+/* Dark theme that overrides for Bootstrap components */
+[data-bs-theme="dark"] .btn-success {
+    background-color: #198754 !important;
+    border-color: #198754 !important;
+}
+
+[data-bs-theme="dark"] .btn-success:hover {
+    background-color: #157347 !important;
+    border-color: #146c43 !important;
+}

@@ -1,0 +1,47 @@
+/* Dark theme styles for Bootstrap components */
+[data-bs-theme="dark"] body {
+    background-color: #121212;
+    color: white;
+}
+
+[data-bs-theme="dark"] .navbar {
+    background-color: #1e1e1e !important;
+}
+
+[data-bs-theme="dark"] .nav-link {
+    color: rgb(186, 75, 75) !important;
+}
+
+[data-bs-theme="dark"] .nav-link:hover {
+    color: #99ccff !important;
+}
+
+[data-bs-theme="dark"] .bg-light {
+    background-color: #1e1e1e !important;
+}
+
+[data-bs-theme="dark"] .text-center {
+    color: #ccc !important;
+}
+
+[data-bs-theme="dark"] .form-control {
+    background-color: #333 !important;
+    color: white !important;
+    border-color: #555 !important;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+    background-color: #333 !important;
+    color: white !important;
+    border-color: #66b3ff !important;
+    box-shadow: 0 0 0 0.2rem rgba(102, 179, 255, 0.25) !important;
+}
+
+/* Add bottom padding to body to prevent footer overlap */
+body {
+    padding-bottom: 80px;
+}
+
+[data-bs-theme="dark"] .fixed-bottom {
+    background-color: #1e1e1e !important;
+}
